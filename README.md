@@ -35,11 +35,17 @@ Keep the script where it is after installing: the application menu entry points 
 
 Check each model's license before using its output.
 
+## Combining two images
+
+With `klein` installed, the script adds an example to SwarmUI's **Simple** tab: **Klein - Combine two images**. Load both images, refer to them as "image 1" and "image 2" in the prompt, and press Generate.
+It is created on `--install klein` or `--start`, only once: if you delete it, it stays deleted.
+The bundled **Basic SDXL** example does not work with any of these models; it needs a full SDXL checkpoint in `Models/Stable-Diffusion`.
+
 ## Uninstall
 
 `--uninstall` removes the program, models, caches, settings, service, menu entry and only the system packages that the script itself installed. It asks for confirmation and offers to keep your generated images.
 
 ## Status
 
-Tested on CachyOS with a Radeon RX 9070 XT: installation and Z-Image Turbo generation.
-**Not tested yet:** `--uninstall`, the `flux3` and `klein` options, and plain Arch Linux.
+Tested on CachyOS with a Radeon RX 9070 XT: installation, Z-Image Turbo and FLUX.2 klein 4B generation (including the two-image example).
+**Not tested yet:** `--uninstall`, the `flux3` option, and plain Arch Linux.
